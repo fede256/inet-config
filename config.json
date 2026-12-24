@@ -1,6 +1,21 @@
 {
-  "dominio": "vps.niconet",
-  "puerto": 80,
-  "ruta": "/.rar",
-  "mensaje": "Bienvenido a iNet conectado calidad!"
+  "Version": "1.0",
+  "mensaje": "Bienvenido a INET",
+  "Servers": [
+    {
+      "Name": "SSH DIRECTO",
+      "FLAG": "ar",
+      "ServerIP": "TU_IP",
+      "ServerPort": 22,
+      "TunnelType": "SSH"
+    },
+    {
+      "Name": "SSH WEBSOCKET",
+      "FLAG": "ar",
+      "ServerIP": "TU_IP",
+      "ServerPort": 80,
+      "TunnelType": "SSH_WEBSOCKET",
+      "WebSocketPath": "/.rar"
+    }
+  ]
 }
