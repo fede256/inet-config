@@ -1,21 +1,23 @@
 {
-  "Version": "1.0",
+  "Version": "1.1",
   "mensaje": "Bienvenido a INET",
   "Servers": [
     {
-      "Name": "SSH DIRECTO",
+      "Name": "SSH flare",
       "FLAG": "ar",
       "ServerIP": "TU_IP",
-      "ServerPort": 22,
-      "TunnelType": "SSH"
+      "ServerPort": 80,
+      "TunnelType": "SSH",
+      "Payload": ""
     },
     {
-      "Name": "SSH WEBSOCKET",
+      "Name": "SSH fronT",
       "FLAG": "ar",
       "ServerIP": "TU_IP",
       "ServerPort": 80,
       "TunnelType": "SSH_WEBSOCKET",
-      "WebSocketPath": "/.rar"
+      "WebSocketPath": "/.rar",
+      "Payload": ""
     }
   ]
 }
