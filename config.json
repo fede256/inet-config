@@ -1,24 +1,26 @@
 {
-  "Version": "1.0",
-  "mensaje": "Bienvenido a INET",
+  "Version": "1.3",
+  "ReleaseNotes": "Nueva Atualizacion Disponível",
+  "UrlUpdate": "github.com/fede256/inet-config/edit/main/config.json",
+  "Sms": "",
+  "LogoLink": "",
   "Servers": [
-    {
-      "Name": "clouflare",
-      "FLAG": "ar",
-      "ServerIP": "emailmarketing.personal.com.ar",
-      "ServerPort": 80,
-      "TunnelType": "SSH",
-      "Payload": "GET / HTTP/1.1[crlf]Host: recargas.personal.com.ar[crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.2[crlf]Host: [host][crlf][lf][crlf]GET /.rar HTTP/1.1[crlf]Host: d25.vps205.shop[crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]"
-    },
-    {
-      "Name": "SSH WEBSOCKET",
-      "FLAG": "ar",
-      "ServerIP": "TU_IP",
-      "ServerPort": 80,
-      "TunnelType": "SSH_WEBSOCKET",
-      "WebSocketPath": "/.rar",
-      "Payload": ""
-    }
-  ]
-}
-  
+  {
+   "Name": "Cloudfront br",
+   "FLAG": "br",
+   "ServerIP": "emailmarketing.personal.com.ar",
+   "ServerPort": "80",
+   "SSLPort": "",
+   "ProxyIP": "emailmarketing.personal.com.ar",
+   "ProxyPort": "80",
+   "ServerUser": "",
+   "ServerPass": "",
+   "Payload": "GET / HTTP/1.1[crlf]Host: recargas.personal.com.ar[crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.2[crlf]Host: [host][crlf][lf][crlf]GET /.rar HTTP/1.1[crlf]Host: d25.vps205.shop[crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]",
+   "SNI": "",
+   "Slowchave": "",
+   "Nameserver": "",
+   "Slowdns": "",
+   "URLCheckuser": "",
+   "TunnelType": "Proxy"
+  },
+ {
