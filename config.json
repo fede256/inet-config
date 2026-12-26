@@ -1,5 +1,5 @@
 {
-  "Version": "1.3",
+  "Version": "1.9",
   "ReleaseNotes": "Nueva Atualizacion ✅️",
   "UrlUpdate": "https://raw.githubusercontent.com/fede256/inet-config/main/config.json",
   "Sms": "",
@@ -12,7 +12,7 @@
    "ServerIP": "emailmarketing.personal.com.ar",
    "ServerPort": "80",
    "SSLPort": "",
-   "ProxyIP": "emailmarketing.personal.com.ar",
+   "ProxyIP": "",
    "ProxyPort": "80",
    "ServerUser": "",
    "ServerPass": "",
