@@ -9,7 +9,7 @@
     "SquidPort":"3128",
     "ConfigCertOvpn":"",
     "OpenVpnAddLine":"TRUE 5G🚀",
-    "WarnMsg":"NICONET",
+    "WarnMsg":"NANDOSLAYER",
     "ReleaseNotes":[
         "TRUE Update",
         "1",
@@ -18,7 +18,7 @@
     "VIP":"vip",
     "UrlUpdate":"github.com/fede256/inet-config/edit/main/config.json",
     "Link":"true",
-    "Saudacao":"Bienvenido cliente",
+    "Saudacao":"hola gente linda",
     "LinkIcone":"",
     "LinkBanner":"",
     "LinkBackground":"",
@@ -27,10 +27,30 @@
     "Hostpp":"nao",
     "Networks":[
 	    {
-            "Name":"Personal Flaredd🌟",
-            "Servidor":"emailmarketing.personal.com.ar",
-            "SPort":"80",
-            "Prox":"emailmarketing.personal.com.:80",
+            "Name":"FRONT 🇧🇷",
+            "Servidor":":7300",
+            "SPort":"",
+            "Prox":"recargas.personal.com.ar:80",
+            "Payload":"GET / HTTP/1.1[crlf]Host: recargas.personal.com.ar[crlf][crlf][split]
+OPTION / HTTP/1.1[crlf]Host: recargas.personal.com.ar[crlf][crlf]GET / HTTP/1.1[crlf]Host:[rotate= cloudfront-03.cdn-hub.org;d2iowtuv61tbhu.cloudfront.net;d9l7mhbnyv6wq.cloudfront.net][crlf]Backend: app398267 [crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]",
+            "Direct":"",
+            "Sni":"",
+            "Payssl":"",
+            "Certopen":"",
+            "Dns1":"",
+            "Dns2":"",
+            "Checkuser":"http://186.148.224.201:443/anymod",
+            "VPNMod":0,
+            "VPNTunMod":1,
+            "Info":"sin saldo ni mb:argentina",
+            "DefaultProxy":true,
+            "CustomSquid":""
+        },
+        {
+            "Name":"FLARE BRASil 🇦🇷 ",
+            "Servidor":":7300",
+            "SPort":"",
+            "Prox":"emailmarketing.personal.com.ar:80",
             "Payload":"GET / HTTP/1.1[crlf]Host: recargas.personal.com.ar[crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.2[crlf]Host: [host][crlf][lf][crlf]GET /.rar HTTP/1.1[crlf]Host: d25.vps205.shop[crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]",
             "Direct":"",
             "Sni":"",
@@ -38,11 +58,13 @@
             "Certopen":"",
             "Dns1":"",
             "Dns2":"",
-            "Checkuser":"",
+            "Checkuser":"http://186.148.224.201:443/anymod",
             "VPNMod":0,
             "VPNTunMod":1,
-            "Info":"App Nesesaria NOVO:Personal",
+            "Info":"CREDITO VALIDO:argentina",
             "DefaultProxy":true,
             "CustomSquid":""
         },
         {
+    ],
+    "ConfigVersion":1}
