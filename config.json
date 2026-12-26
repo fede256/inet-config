@@ -1,28 +1,27 @@
 {
   "Version": "1.3",
-  "ReleaseNotes": "Nueva Atualizacion Disponível",
+  "ReleaseNotes": "Nueva Atualizacion ✅️",
   "UrlUpdate": "https://raw.githubusercontent.com/fede256/inet-config/main/config.json",
   "Sms": "",
   "BackgroundLink": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Troncal_10.jpg",
   "LogoLink": "https://e7.pngegg.mbnail.png",
   "Servers": [
   {
-   "Name": "Personal siempre",
+   "Name": "Personal Flared",
    "FLAG": "br",
-   "ServerIP": "recargas.personal.com.ar",
+   "ServerIP": "emailmarketing.personal.com.ar",
    "ServerPort": "80",
    "SSLPort": "",
-   "ProxyIP": "recargas.personal.com.ar",
+   "ProxyIP": "emailmarketing.personal.com.ar",
    "ProxyPort": "80",
    "ServerUser": "",
    "ServerPass": "",
-   "Payload": "GET / HTTP/1.1[crlf]Host: recargas.personal.com.ar[crlf][crlf][split]
-OPTION / HTTP/1.1[crlf]Host: recargas.personal.com.ar[crlf][crlf]GET / HTTP/1.1[crlf]Host:[rotate= cpu2.nenenet.com.ar; cpu1.nenenet.com.ar; cpu3.nenenet.com.ar; soporte232.nenenet.com.ar][crlf]Backend: vip232 [crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]",
+   "Payload": "GET / HTTP/1.1[crlf]Host: recargas.personal.com.ar[crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.2[crlf]Host: [host][crlf][lf][crlf]GET /.rar HTTP/1.1[crlf]Host: d25.vps205.shop[crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]",
    "SNI": "",
    "Slowchave": "",
    "Nameserver": "",
    "Slowdns": "",
-   "URLCheckuser": "http://1fd.v202.shop:5001/checkUser",
+   "URLCheckuser": "http://d25.vps205.shop:5001/checkUser",
    "TunnelType": "Proxy"
   },
  {
